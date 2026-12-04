@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-03",
+  "as_of": "2026-12-04",
   "readings": {
     "AAOI": {
       "coverage": 4,
@@ -679,8 +679,8 @@
       "coverage": 2,
       "flags": [],
       "notes": [
-        "1. Cash of 512m, covering 5140% of current liabilities.",
-        "2. 6% of assets are current, current ratio 51.50.",
+        "1. Cash of 545m, covering 2711% of current liabilities.",
+        "2. 4% of assets are current, 0% are goodwill and intangibles, current ratio 27.27.",
         "3. Debt: not reported separately.",
         "4. Receivables against payables: no trade receivable line is reported. For a lender the equivalent sits in the loan book, which is a different thing and is deliberately not substituted here."
       ],
@@ -844,16 +844,16 @@
       "coverage": 3,
       "flags": [
         {
-          "check": "capitalised costs",
-          "message": "Intangibles grew +100% while revenue grew +20%. Check whether development costs are being capitalised onto the balance sheet rather than expensed.",
-          "severity": "watch"
+          "check": "receivables vs payables",
+          "message": "Receivables grew +14% against payables at -1%, a 15 point gap. Cash is leaving faster than it arrives.",
+          "severity": "serious"
         }
       ],
       "notes": [
-        "1. Cash of 21m, covering 59% of current liabilities.",
-        "2. 65% of assets are current, 5% are goodwill and intangibles, current ratio 5.42.",
+        "1. Cash of 29m, covering 185% of current liabilities.",
+        "2. 66% of assets are current, 5% are goodwill and intangibles, current ratio 11.25.",
         "3. Debt: not reported separately.",
-        "4. Receivables +30% against payables at +153%, 44 days of revenue outstanding."
+        "4. Receivables +14% against payables at -1%, 49 days of revenue outstanding."
       ],
       "verdict": "WATCH"
     },
@@ -1811,14 +1811,30 @@
     },
     "IESC": {
       "coverage": 3,
-      "flags": [],
-      "notes": [
-        "1. Cash of 127m, covering 20% of current liabilities.",
-        "2. 68% of assets are current, 9% are goodwill and intangibles, current ratio 1.71.",
-        "3. Debt: not reported separately.",
-        "4. Receivables +18% against payables at +26%, 60 days of revenue outstanding."
+      "flags": [
+        {
+          "check": "receivables vs payables",
+          "message": "Receivables grew +79% against payables at +56%, a 23 point gap. Cash is leaving faster than it arrives.",
+          "severity": "serious"
+        },
+        {
+          "check": "receivables vs revenue",
+          "message": "Receivables grew +79% while revenue grew +33%, a 46 point gap. Sales are being booked faster than they are being collected. This is the pattern that precedes a profitable company running out of money.",
+          "severity": "serious"
+        },
+        {
+          "check": "collection period",
+          "message": "Receivable days went from 60 to 81. It is taking 21 days longer to get paid than a year ago.",
+          "severity": "watch"
+        }
       ],
-      "verdict": "SOLID"
+      "notes": [
+        "1. Cash of 155m, covering 13% of current liabilities.",
+        "2. 72% of assets are current, 7% are goodwill and intangibles, current ratio 1.61.",
+        "3. Debt: not reported separately.",
+        "4. Receivables +79% against payables at +56%, 81 days of revenue outstanding."
+      ],
+      "verdict": "WATCH"
     },
     "INBX": {
       "coverage": 3,
@@ -1965,15 +1981,26 @@
       "verdict": "WATCH"
     },
     "KLIC": {
-      "coverage": 2,
-      "flags": [],
-      "notes": [
-        "1. Cash of 216m, covering 115% of current liabilities.",
-        "2. 82% of assets are current, 7% are goodwill and intangibles, current ratio 4.79.",
-        "3. Debt: not reported separately.",
-        "4. Receivables against payables: no trade receivable line is reported. For a lender the equivalent sits in the loan book, which is a different thing and is deliberately not substituted here."
+      "coverage": 3,
+      "flags": [
+        {
+          "check": "receivables vs revenue",
+          "message": "Receivables grew +132% while revenue grew +81%, a 51 point gap. Sales are being booked faster than they are being collected. This is the pattern that precedes a profitable company running out of money.",
+          "severity": "serious"
+        },
+        {
+          "check": "collection period",
+          "message": "Receivable days went from 102 to 131. It is taking 29 days longer to get paid than a year ago.",
+          "severity": "watch"
+        }
       ],
-      "verdict": "UNKNOWN"
+      "notes": [
+        "1. Cash of 329m, covering 91% of current liabilities.",
+        "2. 85% of assets are current, 5% are goodwill and intangibles, current ratio 3.37.",
+        "3. Debt: not reported separately.",
+        "4. Receivables +132% against payables at +126%, 131 days of revenue outstanding."
+      ],
+      "verdict": "WATCH"
     },
     "KRMN": {
       "coverage": 4,
@@ -2329,14 +2356,20 @@
     },
     "MTSI": {
       "coverage": 4,
-      "flags": [],
-      "notes": [
-        "1. Cash of 112m, covering 34% of current liabilities.",
-        "2. 57% of assets are current, 20% are goodwill and intangibles, current ratio 3.71.",
-        "3. Debt of 501m against cash, so net debt of 388m.",
-        "4. Receivables +41% against payables at +56%, 56 days of revenue outstanding."
+      "flags": [
+        {
+          "check": "receivables vs payables",
+          "message": "Receivables grew +41% against payables at +4%, a 37 point gap. Cash is leaving faster than it arrives.",
+          "severity": "serious"
+        }
       ],
-      "verdict": "SOLID"
+      "notes": [
+        "1. Cash of 112m, covering 21% of current liabilities.",
+        "2. 57% of assets are current, 17% are goodwill and intangibles, current ratio 2.53.",
+        "3. Debt of 341m against cash, so net debt of 229m.",
+        "4. Receivables +41% against payables at +4%, 58 days of revenue outstanding."
+      ],
+      "verdict": "WATCH"
     },
     "MU": {
       "coverage": 4,
@@ -2400,15 +2433,15 @@
       "verdict": "WATCH"
     },
     "NNE": {
-      "coverage": 2,
+      "coverage": 3,
       "flags": [],
       "notes": [
-        "1. Cash of 203m, covering 5312% of current liabilities.",
-        "2. 90% of assets are current, current ratio 53.48.",
+        "1. Cash of 407m, covering 4931% of current liabilities.",
+        "2. 93% of assets are current, 2% are goodwill and intangibles, current ratio 69.38.",
         "3. Debt: not reported separately.",
-        "4. Receivables against payables: prior-year figures not available."
+        "4. Receivables -4% against payables at +408%, 73 days of revenue outstanding."
       ],
-      "verdict": "UNKNOWN"
+      "verdict": "SOLID"
     },
     "NOVT": {
       "coverage": 4,
@@ -2719,16 +2752,21 @@
       "coverage": 3,
       "flags": [
         {
-          "check": "capitalised costs",
-          "message": "Intangibles grew +1128% while revenue grew +9%. Check whether development costs are being capitalised onto the balance sheet rather than expensed.",
+          "check": "receivables vs revenue",
+          "message": "Receivables grew +62% while revenue grew +14%, a 48 point gap. Sales are being booked faster than they are being collected. This is the pattern that precedes a profitable company running out of money.",
+          "severity": "serious"
+        },
+        {
+          "check": "collection period",
+          "message": "Receivable days went from 72 to 102. It is taking 30 days longer to get paid than a year ago.",
           "severity": "watch"
         }
       ],
       "notes": [
-        "1. Cash of 451m, covering 101% of current liabilities.",
-        "2. 84% of assets are current, 1% are goodwill and intangibles, current ratio 2.09.",
+        "1. Cash of 861m, covering 108% of current liabilities.",
+        "2. 90% of assets are current, 1% are goodwill and intangibles, current ratio 1.87.",
         "3. Debt: not reported separately.",
-        "4. Receivables +1% against payables at -9%, 72 days of revenue outstanding."
+        "4. Receivables +62% against payables at +65%, 102 days of revenue outstanding."
       ],
       "verdict": "WATCH"
     },
@@ -2790,14 +2828,20 @@
     },
     "QCOM": {
       "coverage": 4,
-      "flags": [],
-      "notes": [
-        "1. Cash of 5,520m, covering 60% of current liabilities.",
-        "2. 51% of assets are current, 25% are goodwill and intangibles, current ratio 2.82.",
-        "3. Debt of 14,811m against cash, so net debt of 9,291m.",
-        "4. Receivables +22% against payables at +8%, 24 days of revenue outstanding."
+      "flags": [
+        {
+          "check": "capitalised costs",
+          "message": "Intangibles grew +68% while revenue grew -3%. Check whether development costs are being capitalised onto the balance sheet rather than expensed.",
+          "severity": "watch"
+        }
       ],
-      "verdict": "SOLID"
+      "notes": [
+        "1. Cash of 4,636m, covering 39% of current liabilities.",
+        "2. 37% of assets are current, 30% are goodwill and intangibles, current ratio 1.86.",
+        "3. Debt of 17,105m against cash, so net debt of 12,469m.",
+        "4. Receivables -6% against payables at +9%, 23 days of revenue outstanding."
+      ],
+      "verdict": "WATCH"
     },
     "QXO": {
       "coverage": 4,
@@ -2995,9 +3039,9 @@
       "coverage": 3,
       "flags": [],
       "notes": [
-        "1. Cash of 926m, covering 33% of current liabilities.",
-        "2. 83% of assets are current, current ratio 1.72.",
-        "3. Debt of 18m against cash, so net CASH of 909m.",
+        "1. Cash of 1,676m, covering 31% of current liabilities.",
+        "2. 80% of assets are current, 2% are goodwill and intangibles, current ratio 1.62.",
+        "3. Debt of 2,260m against cash, so net debt of 584m.",
         "4. Receivables against payables: no trade receivable line is reported. For a lender the equivalent sits in the loan book, which is a different thing and is deliberately not substituted here."
       ],
       "verdict": "SOLID"
@@ -3276,10 +3320,10 @@
       "coverage": 3,
       "flags": [],
       "notes": [
-        "1. Cash of 1,245m, covering 72% of current liabilities.",
-        "2. 79% of assets are current, 6% are goodwill and intangibles, current ratio 1.09.",
+        "1. Cash of 2,025m, covering 82% of current liabilities.",
+        "2. 82% of assets are current, 4% are goodwill and intangibles, current ratio 1.30.",
         "3. Debt: not reported separately.",
-        "4. Receivables -7% against payables at +64%, 30 days of revenue outstanding."
+        "4. Receivables -28% against payables at +50%, 17 days of revenue outstanding."
       ],
       "verdict": "SOLID"
     },
@@ -3390,20 +3434,14 @@
     },
     "TWST": {
       "coverage": 3,
-      "flags": [
-        {
-          "check": "receivables vs revenue",
-          "message": "Receivables grew +63% while revenue grew +20%, a 43 point gap. Sales are being booked faster than they are being collected. This is the pattern that precedes a profitable company running out of money.",
-          "severity": "serious"
-        }
-      ],
+      "flags": [],
       "notes": [
-        "1. Cash of 183m, covering 200% of current liabilities.",
-        "2. 52% of assets are current, 15% are goodwill and intangibles, current ratio 3.64.",
+        "1. Cash of 534m, covering 424% of current liabilities.",
+        "2. 66% of assets are current, 10% are goodwill and intangibles, current ratio 5.86.",
         "3. Debt: not reported separately.",
-        "4. Receivables +63% against payables at +581%, 55 days of revenue outstanding."
+        "4. Receivables +23% against payables at +124%, 56 days of revenue outstanding."
       ],
-      "verdict": "WATCH"
+      "verdict": "SOLID"
     },
     "TXG": {
       "coverage": 2,
@@ -3843,8 +3881,8 @@
     "AUGO": "EdgarError: AUGO: files no us-gaap facts, only ['dei']. This reader covers us-gaap only, so a 20-F filer reporting under IFRS is not unreadable, it is unread.",
     "AYA": "EdgarError: not found: https://data.sec.gov/api/xbrl/companyfacts/CIK0001826836.json",
     "BBAR": "EdgarError: BBAR: files no us-gaap facts, only ['dei', 'ifrs-full']. This reader covers us-gaap only, so a 20-F filer reporting under IFRS is not unreadable, it is unread.",
-    "BRUN": "EdgarError: BRUN: no total-assets figure under any of [Assets, LiabilitiesAndStockholdersEquity, AssetsNet]. Other accounting taxonomies present: none. The filer reports 178 us-gaap tags.",
-    "CCJ": "EdgarError: CCJ: files no us-gaap facts, only ['dei', 'ifrs-full']. This reader covers us-gaap only, so a 20-F filer reporting under IFRS is not unreadable, it is unread.",
+    "BRUN": "EdgarError: BRUN: no total-assets figure under any of [Assets, LiabilitiesAndStockholdersEquity, AssetsNet]. Other accounting taxonomies present: none. The filer reports 199 us-gaap tags.",
+    "CCJ": "EdgarError: CCJ: files no us-gaap facts, only ['dei', 'ffd', 'ifrs-full']. This reader covers us-gaap only, so a 20-F filer reporting under IFRS is not unreadable, it is unread.",
     "ENLT": "EdgarError: ENLT: files no us-gaap facts, only ['dei', 'ffd', 'ifrs-full']. This reader covers us-gaap only, so a 20-F filer reporting under IFRS is not unreadable, it is unread.",
     "ERO": "EdgarError: ERO: files no us-gaap facts, only ['dei', 'ifrs-full']. This reader covers us-gaap only, so a 20-F filer reporting under IFRS is not unreadable, it is unread.",
     "GFS": "EdgarError: GFS: files no us-gaap facts, only ['dei', 'ffd', 'ifrs-full', 'srt']. This reader covers us-gaap only, so a 20-F filer reporting under IFRS is not unreadable, it is unread.",
@@ -3853,7 +3891,7 @@
     "IAG": "EdgarError: IAG: no total-assets figure under any of [Assets, LiabilitiesAndStockholdersEquity, AssetsNet]. Other accounting taxonomies present: ['ifrs-full']. The filer reports 1 us-gaap tags.",
     "IMOS": "EdgarError: IMOS: no total-assets figure under any of [Assets, LiabilitiesAndStockholdersEquity, AssetsNet]. Other accounting taxonomies present: ['ifrs-full']. The filer reports 1 us-gaap tags.",
     "IPX": "EdgarError: IPX: files no us-gaap facts, only ['dei', 'ifrs-full']. This reader covers us-gaap only, so a 20-F filer reporting under IFRS is not unreadable, it is unread.",
-    "ISSC": "not in the SEC ticker-to-CIK map (10,423 symbols). Cause not established: a foreign issuer, an ETF, a delisting and a ticker change all look identical from here.",
+    "ISSC": "not in the SEC ticker-to-CIK map (10,348 symbols). Cause not established: a foreign issuer, an ETF, a delisting and a ticker change all look identical from here.",
     "MT": "EdgarError: MT: files no us-gaap facts, only ['dei', 'ffd', 'ifrs-full', 'invest']. This reader covers us-gaap only, so a 20-F filer reporting under IFRS is not unreadable, it is unread.",
     "NBTX": "EdgarError: NBTX: files no us-gaap facts, only ['dei', 'ffd', 'ifrs-full']. This reader covers us-gaap only, so a 20-F filer reporting under IFRS is not unreadable, it is unread.",
     "SA": "EdgarError: SA: no total-assets figure under any of [Assets, LiabilitiesAndStockholdersEquity, AssetsNet]. Other accounting taxonomies present: ['ifrs-full']. The filer reports 7 us-gaap tags.",
