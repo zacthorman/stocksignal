@@ -1,10 +1,10 @@
-# Signal outcomes, as of 2026-12-05
+# Signal outcomes, as of 2026-12-12
 
-2240 signals in the ledger, 2204 with at least one finished horizon, 36 with nothing finished yet.
+2270 signals in the ledger, 2255 with at least one finished horizon, 15 with nothing finished yet.
 
 Every signal is scored as an equal-weight paper trade whether or not it was taken: the ledger records what the tool claimed, so this measures the tool. Costs of 0.2% are deducted once from the trade and never from the benchmark.
 
-**Entry is the first price that existed after the digest did.** A signal published before the opening bell fills at the next open; one published after it fills at that session's close, which is the next price a reader could actually have paid. Here that is 537 trades filled at an open and 1667 at a close. The split is computed per signal from the ledger's own clock, so it tracks whatever the scheduled scan actually does rather than what it is supposed to do.
+**Entry is the first price that existed after the digest did.** A signal published before the opening bell fills at the next open; one published after it fills at that session's close, which is the next price a reader could actually have paid. Here that is 576 trades filled at an open and 1679 at a close. The split is computed per signal from the ledger's own clock, so it tracks whatever the scheduled scan actually does rather than what it is supposed to do.
 
 **Read the median and the trimmed mean before the mean.** A mean that needs its best trades is a mean you cannot trade, because you do not know in advance which ones they are.
 
@@ -14,15 +14,15 @@ Every signal is scored as an equal-weight paper trade whether or not it was take
 
 | horizon | trades | entry days | mean | median | trim best 5% | hit rate | SPY itself | excess vs SPY (mean / median) | VT itself | excess vs VT (mean / median) |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 5 sessions | 2200 | 67 |   -3.40% |   -3.32% |   -4.59% | 36% |   -0.31% |   -3.09% /   -3.20% |   -0.45% |   -2.94% /   -2.94% |
-| 20 sessions | 2126 | 56 |  -10.39% |  -11.60% |  -12.51% | 26% |   -0.78% |   -9.61% /  -10.97% |   -1.56% |   -8.83% /  -10.20% |
-| 60 sessions | 851 | 18 |  -23.49% |  -26.13% |  -25.88% | 12% |   -3.51% |  -19.97% /  -22.75% |   -4.99% |  -18.50% /  -21.43% |
-| sell on validation | 2204 | 70 |   -2.78% |   -2.32% |   -3.56% | 32% |   -0.10% |   -2.68% /   -2.22% |   -0.32% |   -2.46% /   -1.94% |
+| 5 sessions | 2240 | 71 |   -3.41% |   -3.39% |   -4.60% | 36% |   -0.35% |   -3.06% /   -3.17% |   -0.49% |   -2.92% /   -2.94% |
+| 20 sessions | 2162 | 60 |  -10.37% |  -11.43% |  -12.48% | 26% |   -0.86% |   -9.51% /  -10.72% |   -1.62% |   -8.75% /   -9.85% |
+| 60 sessions | 1003 | 23 |  -23.73% |  -26.29% |  -26.11% | 12% |   -3.80% |  -19.93% /  -22.79% |   -5.15% |  -18.58% /  -21.61% |
+| sell on validation | 2255 | 74 |   -2.82% |   -2.39% |   -3.59% | 31% |   -0.14% |   -2.68% /   -2.21% |   -0.34% |   -2.48% /   -1.96% |
 
 ## The 20-session horizon, in words
 
-These 2126 trades were entered on 56 mornings, 2026-08-14 to 2026-11-05, so this is one window of market rather than a track record. It will read differently every month until the ledger covers several.
-The average one lost to SPY by 9.61 points; the median one lost to it by 10.97.
+These 2162 trades were entered on 60 mornings, 2026-08-14 to 2026-11-12, so this is one window of market rather than a track record. It will read differently every month until the ledger covers several.
+The average one lost to SPY by 9.51 points; the median one lost to it by 10.72.
 
 ## Every entry day at 20 sessions
 
@@ -37,7 +37,7 @@ One row here is one morning's worth of signals, which is one market move. Read t
 | 2026-08-20 | 28 |   -0.44% |   +1.96% |   -0.31% |   -0.13% |
 | 2026-08-21 | 28 |   -1.85% |   -3.87% |   +1.22% |   -3.08% |
 | 2026-08-24 | 30 |   +1.97% |   -0.72% |   +1.38% |   +0.60% |
-| 2026-08-25 | 23 |   -2.21% |   -4.23% |   +0.46% |   -2.68% |
+| 2026-08-25 | 23 |   -2.21% |   -4.23% |   +0.46% |   -2.67% |
 | 2026-08-26 | 26 |   -0.76% |   -7.01% |   +0.57% |   -1.33% |
 | 2026-08-28 | 66 |   +2.04% |   +3.28% |   -0.55% |   +2.59% |
 | 2026-08-31 | 60 |   +7.12% |   +6.63% |   -0.12% |   +7.25% |
@@ -75,7 +75,7 @@ One row here is one morning's worth of signals, which is one market move. Read t
 | 2026-10-19 | 8 |   -4.84% |   -4.08% |   -3.46% |   -1.38% |
 | 2026-10-20 | 4 |   -5.99% |   -5.66% |   -4.76% |   -1.23% |
 | 2026-10-21 | 2 |   +1.10% |   +1.10% |   -5.55% |   +6.65% |
-| 2026-10-22 | 10 |  -16.52% |  -15.36% |   -6.29% |  -10.22% |
+| 2026-10-22 | 10 |  -16.51% |  -15.36% |   -6.29% |  -10.22% |
 | 2026-10-23 | 7 |  -17.62% |  -15.49% |   -9.23% |   -8.39% |
 | 2026-10-26 | 4 |  -23.28% |  -18.68% |   -5.63% |  -17.65% |
 | 2026-10-27 | 6 |  -19.00% |  -19.83% |   -6.61% |  -12.38% |
@@ -86,6 +86,10 @@ One row here is one morning's worth of signals, which is one market move. Read t
 | 2026-11-03 | 14 |   -8.09% |   -6.35% |   -2.05% |   -6.03% |
 | 2026-11-04 | 11 |   -1.77% |   -1.47% |   -3.60% |   +1.83% |
 | 2026-11-05 | 8 |   +6.64% |   +9.62% |   -0.67% |   +7.32% |
+| 2026-11-06 | 5 |   -6.45% |   -6.13% |   -1.92% |   -4.53% |
+| 2026-11-10 | 5 |   -6.56% |   -3.26% |   -3.36% |   -3.20% |
+| 2026-11-11 | 10 |  -14.60% |  -14.63% |   -7.41% |   -7.19% |
+| 2026-11-12 | 16 |   -7.50% |   -8.45% |   -6.85% |   -0.66% |
 
 ## Every entry day at sell on validation
 
@@ -100,7 +104,7 @@ One row here is one morning's worth of signals, which is one market move. Read t
 | 2026-08-20 | 28 |   -0.07% |   -0.29% |   -0.02% |   -0.05% |
 | 2026-08-21 | 28 |   -4.87% |   -4.76% |   -0.09% |   -4.77% |
 | 2026-08-24 | 30 |   -4.09% |   -4.21% |   -0.01% |   -4.08% |
-| 2026-08-25 | 23 |   -3.45% |   -3.84% |   -0.24% |   -3.20% |
+| 2026-08-25 | 23 |   -3.44% |   -3.84% |   -0.24% |   -3.20% |
 | 2026-08-26 | 26 |   -5.20% |   -5.14% |   -0.02% |   -5.18% |
 | 2026-08-28 | 66 |   -6.08% |   -5.68% |   -1.02% |   -5.06% |
 | 2026-08-31 | 60 |   -2.83% |   -2.49% |   -0.55% |   -2.28% |
@@ -160,28 +164,32 @@ One row here is one morning's worth of signals, which is one market move. Read t
 | 2026-11-19 | 1 |   +5.05% |   +5.05% |   +1.18% |   +3.87% |
 | 2026-11-20 | 6 |  +11.11% |  +10.61% |   +5.00% |   +6.11% |
 | 2026-11-24 | 3 |   -5.76% |   -5.37% |   -2.17% |   -3.59% |
-| 2026-12-01 | 2 |   +4.80% |   +4.80% |   +0.00% |   +4.80% |
-| 2026-12-02 | 1 |  +10.76% |  +10.76% |   -0.66% |  +11.42% |
-| 2026-12-03 | 1 |   +0.52% |   +0.52% |   +0.14% |   +0.38% |
+| 2026-12-01 | 10 |   -1.20% |   -1.70% |   -1.57% |   +0.37% |
+| 2026-12-02 | 8 |   -0.76% |   -1.89% |   -2.03% |   +1.26% |
+| 2026-12-03 | 10 |   -7.03% |   -7.89% |   -1.37% |   -5.66% |
+| 2026-12-04 | 12 |   -5.13% |   -3.76% |   -1.26% |   -3.87% |
+| 2026-12-08 | 5 |   -1.83% |   -3.13% |   -0.85% |   -0.98% |
+| 2026-12-09 | 6 |   -3.02% |   -2.06% |   -1.29% |   -1.73% |
+| 2026-12-10 | 4 |   -5.99% |   -5.76% |   -2.11% |   -3.89% |
 
 ## Data check: are these the prices the digest printed?
 
-**No, and every number above is suspect.** 114 of 2240 signals (5.1%) disagree with the close the digest recorded on the same date, so the returns are measured from prices the tool never claimed.
+**No, and every number above is suspect.** 134 of 2270 signals (5.9%) disagree with the close the digest recorded on the same date, so the returns are measured from prices the tool never claimed.
 
 First ten:
 
 | ticker | date | digest said | bars say | gap |
 |---|---|---:|---:|---:|
 | SNDK | 2026-08-13 | 1,528.11 | 191.01 | -87.50% |
+| SITM | 2026-08-13 | 687.93 | 229.31 | -66.67% |
 | HMY | 2026-08-13 | 19.26 | 18.84 | -2.18% |
 | ADEA | 2026-08-13 | 28.69 | 28.52 | -0.59% |
 | SNDK | 2026-08-14 | 1,641.11 | 205.14 | -87.50% |
+| SITM | 2026-08-14 | 711.91 | 237.30 | -66.67% |
 | ADEA | 2026-08-14 | 29.83 | 29.66 | -0.57% |
 | VSH | 2026-08-14 | 35.08 | 34.84 | -0.68% |
 | POWI | 2026-08-14 | 62.75 | 62.18 | -0.91% |
 | AUGO | 2026-08-14 | 76.02 | 74.51 | -1.99% |
-| HMY | 2026-08-14 | 19.44 | 19.02 | -2.16% |
-| SNDK | 2026-08-17 | 1,786.85 | 223.36 | -87.50% |
 
 ## By screen, at 20 sessions
 
@@ -189,9 +197,9 @@ Descriptive. A screen looking better here is not a reason to promote it: these a
 
 | screen | n | mean | median | trim best 5% | excess vs SPY | excess vs VT |
 |---|---:|---:|---:|---:|---:|---:|
-| breakout | 67 |  -13.98% |  -14.18% |  -15.76% |  -13.33% |  -12.38% |
-| tradability | 1593 |  -11.18% |  -12.27% |  -13.36% |  -10.53% |   -9.65% |
-| trend | 2086 |  -10.35% |  -11.63% |  -12.47% |   -9.57% |   -8.79% |
+| breakout | 72 |  -13.89% |  -13.43% |  -15.53% |  -12.85% |  -12.01% |
+| tradability | 1629 |  -11.14% |  -11.95% |  -13.30% |  -10.37% |   -9.53% |
+| trend | 2119 |  -10.33% |  -11.44% |  -12.43% |   -9.47% |   -8.72% |
 
 ---
 

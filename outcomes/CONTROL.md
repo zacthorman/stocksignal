@@ -1,4 +1,4 @@
-# Did passing the screens beat not passing them? As of 2026-12-05
+# Did passing the screens beat not passing them? As of 2026-12-12
 
 Each morning's published signals against the names the same scan rejected **on a screen rather than a gate**: same watchlist, same day, same holding period, so the beta and the market cancel and what is left is the screens' opinion.
 
@@ -8,7 +8,7 @@ Each morning's published signals against the names the same scan rejected **on a
 
 ## 5 sessions
 
-**32 of 67 days favour the screens**, median daily difference **-0.07 points**. Those days overlap heavily, so that count is description rather than evidence.
+**34 of 71 days favour the screens**, median daily difference **-0.07 points**. Those days overlap heavily, so that count is description rather than evidence.
 
 Of the 12 non-overlapping days, 7 favour the screens: sign test p = 0.774.
 
@@ -35,7 +35,7 @@ Of the 12 non-overlapping days, 7 favour the screens: sign test p = 0.774.
 | 2026-09-10 | 42 | +0.86% | 163 | -1.01% | +1.87 |
 | 2026-09-11 | 52 | +11.50% | 153 | +5.40% | +6.10 |
 | 2026-09-14 | 15 | +15.14% | 187 | +9.56% | +5.58 |
-| 2026-09-15 | 19 | +4.68% | 182 | +6.99% | -2.32 |
+| 2026-09-15 | 19 | +4.68% | 182 | +6.99% | -2.31 |
 | 2026-09-16 | 24 | +2.64% | 178 | +3.99% | -1.35 |
 | 2026-09-17 | 45 | +3.76% | 158 | +3.36% | +0.40 |
 | 2026-09-18 | 50 | -1.22% | 153 | -1.86% | +0.64 |
@@ -51,12 +51,12 @@ Of the 12 non-overlapping days, 7 favour the screens: sign test p = 0.774.
 | 2026-10-05 | 81 | -9.58% | 119 | -7.62% | -1.96 |
 | 2026-10-06 | 83 | -12.21% | 120 | -10.65% | -1.56 |
 | 2026-10-07 | 48 | -12.09% | 151 | -7.19% | -4.90 |
-| 2026-10-08 | 40 | -17.56% | 157 | -12.81% | -4.75 |
+| 2026-10-08 | 40 | -17.56% | 157 | -12.81% | -4.74 |
 | 2026-10-12 | 33 | -10.23% | 162 | -8.93% | -1.30 |
 | 2026-10-13 | 18 | +0.06% | 173 | -0.57% | +0.63 |
 | 2026-10-14 | 7 | -4.64% | 176 | -7.78% | +3.14 |
 | 2026-10-15 | 1 | +4.86% | 186 | -3.52% | +8.38 |
-| 2026-10-16 | 8 | -0.52% | 177 | -2.87% | +2.36 |
+| 2026-10-16 | 8 | -0.52% | 177 | -2.88% | +2.36 |
 | 2026-10-19 | 4 | -2.06% | 180 | +0.47% | -2.53 |
 | 2026-10-20 | 2 | -2.27% | 183 | +0.85% | -3.12 |
 | 2026-10-21 | 10 | +3.41% | 173 | +7.86% | -4.45 |
@@ -81,10 +81,14 @@ Of the 12 non-overlapping days, 7 favour the screens: sign test p = 0.774.
 | 2026-11-18 | 1 | -3.83% | 158 | -1.48% | -2.35 |
 | 2026-11-19 | 6 | +10.86% | 152 | +13.88% | -3.02 |
 | 2026-11-23 | 3 | +8.51% | 144 | +13.84% | -5.32 |
+| 2026-11-30 | 10 | -0.75% | 138 | -6.22% | +5.46 |
+| 2026-12-01 | 8 | +0.39% | 144 | -4.04% | +4.43 |
+| 2026-12-02 | 10 | -11.17% | 141 | -10.80% | -0.37 |
+| 2026-12-03 | 12 | -7.37% | 139 | -5.16% | -2.22 |
 
 ## 20 sessions
 
-**24 of 56 days favour the screens**, median daily difference **-1.26 points**. Those days overlap heavily, so that count is description rather than evidence.
+**27 of 60 days favour the screens**, median daily difference **-0.84 points**. Those days overlap heavily, so that count is description rather than evidence.
 
 **No test yet.** Only 3 non-overlapping days exist at this horizon, and even if every one agreed the p could not fall below 0.250. A number here would read as a measurement when it would only be arithmetic on one observation, so there isn't one.
 
@@ -106,11 +110,11 @@ Of the 12 non-overlapping days, 7 favour the screens: sign test p = 0.774.
 | 2026-09-02 | 14 | +9.30% | 191 | +7.33% | +1.97 |
 | 2026-09-03 | 28 | -3.60% | 179 | +6.24% | -9.85 |
 | 2026-09-04 | 41 | +6.70% | 164 | +3.90% | +2.79 |
-| 2026-09-08 | 64 | +5.89% | 141 | +1.79% | +4.09 |
+| 2026-09-08 | 64 | +5.89% | 141 | +1.80% | +4.09 |
 | 2026-09-09 | 69 | +4.88% | 136 | +0.83% | +4.05 |
 | 2026-09-10 | 42 | +3.40% | 163 | +0.49% | +2.91 |
 | 2026-09-11 | 52 | +7.50% | 153 | +1.30% | +6.21 |
-| 2026-09-14 | 15 | +5.32% | 187 | +2.65% | +2.67 |
+| 2026-09-14 | 15 | +5.32% | 187 | +2.64% | +2.68 |
 | 2026-09-15 | 19 | -3.04% | 182 | -4.31% | +1.27 |
 | 2026-09-16 | 24 | -5.71% | 178 | -7.50% | +1.80 |
 | 2026-09-17 | 45 | -12.16% | 158 | -12.02% | -0.14 |
@@ -146,10 +150,14 @@ Of the 12 non-overlapping days, 7 favour the screens: sign test p = 0.774.
 | 2026-11-02 | 14 | -6.15% | 168 | -6.19% | +0.04 |
 | 2026-11-03 | 11 | -1.27% | 171 | +1.03% | -2.29 |
 | 2026-11-04 | 8 | +9.82% | 169 | +5.83% | +4.00 |
+| 2026-11-05 | 5 | -5.93% | 160 | -2.60% | -3.33 |
+| 2026-11-09 | 5 | -3.06% | 170 | -6.92% | +3.86 |
+| 2026-11-10 | 10 | -14.43% | 162 | -15.56% | +1.13 |
+| 2026-11-11 | 16 | -8.25% | 153 | -13.40% | +5.15 |
 
 ---
 
-Cohorts came from 71 digests: 11240 rejections on a screen, 4696 on a hard gate. Gated names are excluded from the control on purpose: a name turned down for an 11 million float says nothing about the trend screen.
+Cohorts came from 76 digests: 11941 rejections on a screen, 5245 on a hard gate. Gated names are excluded from the control on purpose: a name turned down for an 11 million float says nothing about the trend screen.
 
 Costs are not deducted on either leg, because both cohorts pay the same round trip and it cancels in the difference.
 
